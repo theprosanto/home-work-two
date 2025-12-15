@@ -1,0 +1,16 @@
+body{
+    
+    text-align: center;
+    background-color: rgb(68, 190, 43);
+    padding: 20px;
+}
+
+.rform{
+    border-radius: 10px;
+    background-color: aliceblue;
+    margin: 0px 500px 0px 500px;
+    padding: 20px 0px 20px 0px;
+}
+.rform:hover{
+    background-color:burlywood;
+}
